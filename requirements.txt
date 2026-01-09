@@ -22,3 +22,4 @@ mkdocs-git-authors-plugin>=0.7.0
 # mkdocs-google-analytics>=0.1.0
 # pillow>=10.0.0
 # cairosvg>=2.7.0
+urllib3>=2.6.3 # not directly required, pinned by Snyk to avoid a vulnerability
